@@ -1,14 +1,12 @@
 ```
-# Dependencies
+# Node.js dependencies
 node_modules/
 
-# Build outputs
+# TypeScript/JavaScript build output
 dist/
 build/
-coverage/
-
-# Logs
-*.log
+*.js.map
+*.tsbuildinfo
 
 # Environment variables
 .env
@@ -20,33 +18,25 @@ coverage/
 .idea/
 *.swp
 *.swo
+
+# Logs
+*.log
+
+# Temporary files
 *.tmp
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Compiled JavaScript
-*.min.js
-*.bundle.js
-
-# TypeScript
-*.tsbuildinfo
-
-# OS generated files
 .DS_Store
 Thumbs.db
 
-# Testing
-.nyc_output/
+# Coverage reports
 coverage/
 htmlcov/
-.coverage
+*.coverage
 
-# Vite specific
-.vite/
+# Package manager caches
+.npm/
+.yarn/
+.pnpm-store/
+
+# TypeScript cache
+*.tsbuildinfo
 ```
